@@ -1,0 +1,273 @@
+<!-- ========================= -->
+<!-- FILE: index.html -->
+<!-- ========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>PRAGDHANA BANK</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+    <div class="spinner"></div>
+</div>
+
+<!-- Navbar -->
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-building-columns"></i>
+            PRAGDHANA BANK
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Achievements</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <!-- Language Buttons -->
+            <div class="language-switch">
+                <button>EN</button>
+                <button>සිං</button>
+                <button>TA</button>
+            </div>
+
+            <!-- Dark Mode -->
+            <button id="darkModeToggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Welcome to PRAGDHANA BANK</h1>
+        <p>Your Trusted Financial Partner Since 2005</p>
+
+        <div class="hero-buttons">
+            <a href="#" class="btn">Open Account</a>
+            <a href="#" class="btn btn-outline">Apply Loan</a>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section class="about reveal" id="about">
+    <div class="container">
+        <h2>About Us</h2>
+
+        <p>
+            Established in 2005, PRAGDHANA BANK has become one of the most trusted
+            financial institutions providing secure banking solutions for customers.
+            We focus on customer satisfaction, digital banking innovation, and reliable
+            financial services for individuals and businesses.
+        </p>
+    </div>
+</section>
+
+<!-- Services -->
+<section class="services reveal" id="services">
+    <div class="container">
+        <h2>Our Services</h2>
+
+        <div class="service-grid">
+
+            <div class="card">
+                <i class="fa-solid fa-piggy-bank"></i>
+                <h3>Savings Accounts</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-coins"></i>
+                <h3>Fixed Deposits</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+                <h3>Personal Loans</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-briefcase"></i>
+                <h3>Business Loans</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-globe"></i>
+                <h3>Online Banking</h3>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>Mobile Banking</h3>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio -->
+<section class="portfolio reveal" id="portfolio">
+    <div class="container">
+        <h2>Our Achievements</h2>
+
+        <div class="stats">
+
+            <div class="stat-box">
+                <h3 class="counter" data-target="50000">0</h3>
+                <p>Customers</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 class="counter" data-target="120">0</h3>
+                <p>Branches</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 class="counter" data-target="20">0</h3>
+                <p>Years Experience</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 class="counter" data-target="99">0</h3>
+                <p>Customer Satisfaction</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery reveal" id="gallery">
+    <div class="container">
+        <h2>Gallery</h2>
+
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4" alt="">
+            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a" alt="">
+            <img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc" alt="">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216" alt="">
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials reveal">
+    <div class="container">
+        <h2>Customer Reviews</h2>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+                <h3>Kamal Perera</h3>
+                <p>“Excellent banking services and friendly customer support.”</p>
+            </div>
+
+            <div class="testimonial-card">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+                <h3>Nadeesha Silva</h3>
+                <p>“Fast loan approval process and secure digital banking.”</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq reveal">
+    <div class="container">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                How can I open an account?
+            </button>
+            <div class="faq-answer">
+                <p>You can visit any branch or apply online.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Do you provide online banking?
+            </button>
+            <div class="faq-answer">
+                <p>Yes, we provide secure online and mobile banking.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact reveal" id="contact">
+    <div class="container">
+        <h2>Contact Us</h2>
+
+        <div class="contact-wrapper">
+
+            <form>
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Email">
+                <textarea placeholder="Message"></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+
+            <div class="contact-info">
+                <p><i class="fa-solid fa-phone"></i> +94 11 2345678</p>
+                <p><i class="fa-solid fa-envelope"></i> info@pragdhana.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Colombo, Sri Lanka</p>
+
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18"
+                    width="100%"
+                    height="250"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="socials">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-linkedin"></i>
+    </div>
+
+    <p>© 2026 PRAGDHANA BANK. All Rights Reserved.</p>
+</footer>
+
+<!-- Back to Top -->
+<button id="topBtn">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
